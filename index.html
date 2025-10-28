@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ name }} | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <h1>{{ name }}</h1>
+        <p>{{ role }}</p>
+        <a href="/contact">Contact Me</a>
+    </header>
+
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            {% for skill in skills %}
+                <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        {% for project in projects %}
+            <div class="project">
+                <h3>{{ project.title }}</h3>
+                <p>{{ project.desc }}</p>
+            </div>
+        {% endfor %}
+    </section>
+</body>
+</html>
